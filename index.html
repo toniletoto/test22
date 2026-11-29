@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ministère de la Justice | Tribunal Judiciaire de Marseille</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="top-line"></div>
+
+    <header class="header">
+        <div class="header-container">
+
+            <a href="#accueil" class="republic-logo" data-section-target="accueil">
+                <div class="flag" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <strong>RÉPUBLIQUE<br>FRANÇAISE</strong>
+                <small>Liberté • Égalité • Fraternité</small>
+            </a>
+
+            <div class="header-separator"></div>
+
+            <div class="institution">
+                <span class="institution-label">MINISTÈRE DE LA JUSTICE • PORTAIL OFFICIEL</span>
+                <h1>Tribunal Judiciaire de Marseille</h1>
+                <p>Juridiction judiciaire — Ressort d'Aix-en-Provence</p>
+            </div>
+
+        </div>
+
+        <nav class="navigation" aria-label="Navigation principale">
+            <div class="nav-container">
+                <a href="#accueil" class="nav-link active" data-section-target="accueil">
+                    <span class="nav-dot"></span>
+                    Accueil
+                </a>
+                <a href="#contacter" class="nav-link" data-section-target="contacter">
+                    <span class="nav-dot"></span>
+                    Contacter
+                </a>
+                <a href="#mes-demarches" class="nav-link" data-section-target="mes-demarches">
+                    <span class="nav-dot"></span>
+                    Mes démarches
+                </a>
+                <a href="#personnel" class="nav-link" data-section-target="personnel">
+                    <span class="nav-dot"></span>
+                    Espace personnel
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+
+        <!-- ACCUEIL -->
+        <section id="section-accueil" class="page-section active" aria-label="Présentation de la juridiction">
+            <div class="white-card hero-card" data-reveal>
+                <div class="card-badge-row">
+                    <span class="gov-tag">JURIDICTION JUDICIAIRE — RESSORT D'AIX-EN-PROVENCE</span>
+                    <span class="gov-tag gov-tag-soft">SERVICE PUBLIC DE LA JUSTICE</span>
+                </div>
+
+                <h2 class="hero-title">Tribunal Judiciaire de Marseille</h2>
+                <p class="hero-description">
+                    Juridiction de première instance de droit commun, le Tribunal Judiciaire de Marseille assure le service public de la justice au quotidien. Effectuez vos demandes de rendez-vous, déposez votre candidature et suivez l'avancement de vos démarches en direct.
+                </p>
+
+                <div class="hero-actions">
+                    <button type="button" class="btn btn-primary" data-go-section="contacter">
+                        Prendre rendez-vous
+                    </button>
+                    <button type="button" class="btn btn-secondary" data-go-section="mes-demarches">
+                        Suivre mes démarches
+                    </button>
+                </div>
+
+                <div class="highlights-grid">
+                    <div class="mini-panel" data-reveal>
+                        <strong>Accueil & Greffes</strong>
+                        <span>Prise de rendez-vous et orientation vers le service compétent.</span>
+                    </div>
+                    <div class="mini-panel" data-reveal>
+                        <strong>Suivi en direct</strong>
+                        <span>Consultation du statut et des messages de traitement de votre demande.</span>
+                    </div>
+                    <div class="mini-panel" data-reveal>
+                        <strong>Traitement structuré</strong>
+                        <span>Gestion dédiée par les agents et l'administration du tribunal.</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTER -->
+        <section id="section-contacter" class="page-section" aria-label="Contacter et prise de rendez-vous">
+            <div class="white-card contact-card" data-reveal>
+                <span class="gov-tag">PRISE DE RENDEZ-VOUS</span>
+                <h2 class="section-heading">Formulaire de demande de rendez-vous</h2>
+                <p class="section-subtitle">
+                    Transmettez votre demande ci-dessous. Un identifiant de suivi vous sera attribué pour consulter l'état de votre démarche.
+                </p>
+
+                <form id="rdvForm" class="gov-form" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nom">Nom <span aria-hidden="true">*</span></label>
+                            <input type="text" id="nom" name="nom" placeholder="Ex. Dupont" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="prenom">Prénom <span aria-hidden="true">*</span></label>
+                            <input type="text" id="prenom" name="prenom" placeholder="Ex. Camille" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="pseudoDiscord">Pseudo Discord <span aria-hidden="true">*</span></label>
+                            <input type="text" id="pseudoDiscord" name="pseudoDiscord" placeholder="Ex. lunox_67_" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telephone">Téléphone</label>
+                            <input type="tel" id="telephone" name="telephone" placeholder="06 12 34 56 78">
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="service">Service concerné <span aria-hidden="true">*</span></label>
+                            <select id="service" name="service" required>
+                                <option value="">Sélectionner un service</option>
+                                <option value="Greffe civil">Greffe civil</option>
+                                <option value="Affaires familiales (JAF)">Affaires familiales (JAF)</option>
+                                <option value="Bureau d'aide juridictionnelle">Bureau d'aide juridictionnelle</option>
+                                <option value="Accueil / Renseignements généraux">Accueil / Renseignements généraux</option>
+                                <option value="Recrutement / Candidature">Recrutement / Candidature</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="dateRdv">Date souhaitée <span aria-hidden="true">*</span></label>
+                            <input type="date" id="dateRdv" name="dateRdv" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="motif">Motif / Objet de la démarche <span aria-hidden="true">*</span></label>
+                        <textarea id="motif" name="motif" rows="4" placeholder="Précisez l'objet de votre rendez-vous ou la référence de votre dossier..." required></textarea>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">
+                            Envoyer la demande
+                        </button>
+                    </div>
+
+                    <p id="formFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- MES DÉMARCHES -->
+        <section id="section-mes-demarches" class="page-section" aria-label="Suivi de mes démarches">
+            <div class="white-card" data-reveal>
+                <span class="gov-tag">SUIVI EN DIRECT</span>
+                <h2 class="section-heading">Mes démarches</h2>
+                <p class="section-subtitle">
+                    Retrouvez vos demandes, le statut attribué par le personnel et les messages associés à votre dossier.
+                </p>
+
+                <div class="search-bar">
+                    <div class="form-group search-input-wrap">
+                        <label for="suiviSearch">Rechercher par identifiant (RDV-...), nom ou Pseudo Discord</label>
+                        <input type="text" id="suiviSearch" placeholder="Ex. RDV-..., Dupont ou lunox_67_...">
+                    </div>
+                    <button type="button" id="suiviResetBtn" class="btn btn-secondary">Tout afficher</button>
+                </div>
+
+                <div id="visitorDemarchesList" class="demarches-list"></div>
+            </div>
+        </section>
+
+        <!-- ESPACE PERSONNEL & ADMINISTRATION -->
+        <section id="section-personnel" class="page-section" aria-label="Espace personnel et administration">
+
+            <!-- CONNEXION -->
+            <div id="staffLoginPanel" class="white-card login-card" data-reveal>
+                <span class="gov-tag">ACCÈS SÉCURISÉ</span>
+                <h2 class="section-heading">Connexion à l'espace personnel</h2>
+                <p class="section-subtitle">
+                    Connectez-vous avec votre compte agent ou administrateur. (Démo : <code>admin</code> / <code>admin2026</code> ou <code>greffe</code> / <code>justice2026</code>).
+                </p>
+
+                <form id="staffLoginForm" class="gov-form" novalidate>
+                    <div class="form-group">
+                        <label for="staffUsername">Identifiant <span aria-hidden="true">*</span></label>
+                        <input type="text" id="staffUsername" name="username" placeholder="Ex. admin" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="staffPassword">Mot de passe <span aria-hidden="true">*</span></label>
+                        <input type="password" id="staffPassword" name="password" placeholder="••••••••••" required>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Se connecter</button>
+                    </div>
+
+                    <p id="loginFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+
+            <!-- TABLEAU DE BORD CONNECTÉ -->
+            <div id="staffDashboardPanel" class="staff-workspace hidden">
+
+                <div class="white-card dashboard-banner" data-reveal>
+                    <div class="dashboard-header">
+                        <div>
+                            <div class="card-badge-row">
+                                <span class="gov-tag">SESSION ACTIVE</span>
+                                <span id="currentUserRoleBadge" class="role-badge">PERSONNEL</span>
+                            </div>
+                            <h2 class="section-heading">Espace de traitement — <span id="currentUserName">Agent</span></h2>
+                            <p class="section-subtitle">
+                                Gérez les statuts et les messages destinés aux visiteurs. Les modifications sont visibles immédiatement dans <strong>Mes démarches</strong>.
+                            </p>
+                        </div>
+                        <button type="button" id="staffLogoutBtn" class="btn btn-secondary">Déconnexion</button>
+                    </div>
+                </div>
+
+                <!-- MODULE ADMINISTRATEUR : CRÉATION D'ACCÈS -->
+                <div id="adminAccessPanel" class="white-card admin-card hidden" data-reveal>
+                    <span class="gov-tag gov-tag-red">ACCÈS ADMINISTRATEUR</span>
+                    <h3 class="sub-heading">Créer un nouvel accès (Personnel ou Administrateur)</h3>
+                    <p class="section-subtitle">
+                        En tant qu'administrateur, vous pouvez créer de nouveaux comptes d'accès et leur attribuer les droits d'administration ou de traitement.
+                    </p>
+
+                    <form id="createUserForm" class="gov-form" novalidate>
+                        <div class="form-row-3">
+                            <div class="form-group">
+                                <label for="newUserLogin">Nouvel identifiant <span aria-hidden="true">*</span></label>
+                                <input type="text" id="newUserLogin" name="newUserLogin" placeholder="Ex. greffier_marseille" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="newUserPassword">Mot de passe <span aria-hidden="true">*</span></label>
+                                <input type="password" id="newUserPassword" name="newUserPassword" placeholder="Minimum 6 caractères" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="newUserRole">Niveau d'accès <span aria-hidden="true">*</span></label>
+                                <select id="newUserRole" name="newUserRole" required>
+                                    <option value="staff">Personnel (Traitement des demandes)</option>
+                                    <option value="admin">Administrateur (Création d'accès + traitement)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary">Créer l'accès</button>
+                        </div>
+
+                        <p id="createUserFeedback" class="form-feedback" role="status" aria-live="polite"></p>
+                    </form>
+
+                    <div class="accounts-box">
+                        <h4 class="accounts-title">Comptes enregistrés</h4>
+                        <div id="accountsList" class="accounts-list"></div>
+                    </div>
+                </div>
+
+                <!-- TRAITEMENT DES DEMANDES -->
+                <div class="white-card" data-reveal>
+                    <span class="gov-tag">DEMANDES & DÉCISIONS</span>
+                    <h3 class="sub-heading">Traitement des rendez-vous et démarches</h3>
+                    <p class="section-subtitle">
+                        Choisissez un statut (<strong>En attente</strong>, <strong>Accepté</strong>, <strong>Refusé</strong>) et ajoutez un message explicatif visible côté visiteur.
+                    </p>
+
+                    <div id="staffDemarchesList" class="demarches-list"></div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <div class="footer-flag" aria-hidden="true">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <strong>RÉPUBLIQUE FRANÇAISE</strong>
+            </div>
+
+            <div class="footer-bottom">
+                <span>Maquette institutionnelle non officielle</span>
+                <span>Ministère de la Justice — Tribunal Judiciaire de Marseille</span>
+                <span>© 2026</span>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
